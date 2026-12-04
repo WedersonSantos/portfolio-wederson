@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { profile } from "@/data/profile";
 import { Icon } from "@/components/ui/Icon";
+import { FooterWordmark } from "@/components/ui/FooterWordmark";
 
 const footerNavigation = [
   { label: "Início", href: "/#inicio" },
@@ -124,6 +125,8 @@ export function Footer() {
             </ul>
           </div>
         </div>
+
+        <FooterWordmark />
 
         <div className="footer-bottom">
           <p className="footer-copyright">© {new Date().getFullYear()} {profile.name}</p>
