@@ -59,7 +59,7 @@ As capturas de projetos existentes são preservadas. Ícones reutilizam o sistem
 - Menu mobile com nome acessível, estado expandido, fechamento por Escape e retorno do foco.
 - Manter skip link, semântica dos títulos, links externos identificados e estados de foco.
 - Não ocultar conteúdo atrás de animações de entrada.
-- Botões primários usam Azul Royal escuro (`#1d4ed8`, hover `#1e40af`) com texto `#ffffff` para contraste > 6.5:1 (WCAG AA/AAA).
+- Botões primários usam Azul Royal escuro (`#1d4ed8`, hover `#1e40af`) com texto `#ffffff` para contraste > 6.5:1 (WCAG AA).
 - Faixa de impacto invertida usa fundo `#edf2ff` e texto `#050811` (contraste WCAG AAA).
 - Movimento reduzido e modo de cores forçadas preservam legibilidade.
 - Manter os filtros e interações das demos, com indicação explícita de dados fictícios.
