@@ -1,5 +1,5 @@
 export type Project = {
-  slug: string; name: string; category: string; summary: string; status: string;
+  slug: string; name: string; period: string; category: string; summary: string; status: string;
   context: string; problem: string; decision: string; contribution: string[];
   result: string; limits: string; stack: string[]; flow: string[]; url?: string;
   validation?: string[]; learning?: string; outcome?: string;
@@ -7,7 +7,7 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "farmgeo", name: "FarmGeo", category: "Automação · dados geoespaciais",
+    slug: "farmgeo", name: "FarmGeo", period: "2024 — 2026", category: "Automação · dados geoespaciais",
     summary: "Integração com API governamental e conversão de dados geoespaciais com verificação de geometria e atributos.", status: "Experiência profissional · Owl Mídia",
     outcome: "De cerca de 3 dias para 3 horas de processamento.",
     context: "A empresa precisava obter dados de uma API governamental e disponibilizá-los em Shapefile e KML para ferramentas GIS e mapas interativos. Minha atuação começou na homologação da API e na configuração do ambiente cloud para baixar os dados.",
@@ -21,7 +21,7 @@ export const projects: Project[] = [
     stack: ["Python", "APIs", "Cloud", "Shapefile", "KML", "JSON", "GIS"], flow: ["API e binários", "Shapefile", "Conferência", "KML", "Nova conferência"],
   },
   {
-    slug: "base-conhecimento", name: "Base de conhecimento técnico", category: "Documentação · IA generativa",
+    slug: "base-conhecimento", name: "Base de conhecimento técnico", period: "2026", category: "Documentação · IA generativa",
     summary: "Documentação organizada para apoiar a investigação de problemas em ERP.", status: "Experiência profissional · Apollo Gestão de Sistemas",
     context: "Tutoriais, procedimentos e registros técnicos estavam distribuídos em diferentes documentos usados no suporte a um sistema ERP.",
     problem: "Localizar uma orientação e relacioná-la ao problema investigado exigia consultar materiais dispersos e conferir o contexto de cada procedimento.",
@@ -34,7 +34,7 @@ export const projects: Project[] = [
     stack: ["ChatGPT", "Documentação técnica", "SQL", "ERP"], flow: ["Documentos", "Organização", "Contexto", "Consulta assistida", "Validação humana"],
   },
   {
-    slug: "achei-araxa", name: "Achei Araxá", category: "Plataforma web · informação",
+    slug: "achei-araxa", name: "Achei Araxá", period: "2023 — 2025", category: "Plataforma web · informação",
     summary: "Organização de informações e interfaces para uma plataforma de serviços.", status: "Experiência profissional · Owl Mídia",
     context: "Atuação na plataforma Achei Araxá, com foco na experiência de acesso e organização das informações.",
     problem: "Uma plataforma com diferentes serviços precisa facilitar a localização de informações e orientar a navegação com clareza.",
@@ -47,7 +47,7 @@ export const projects: Project[] = [
     stack: ["Interfaces web", "Arquitetura de informação", "Usabilidade"], flow: ["Necessidade", "Categoria", "Serviço", "Orientação", "Próximo passo"], url: "https://achei.araxa.mg.gov.br/",
   },
   {
-    slug: "aacb", name: "Gestão de associados · AACB", category: "Aplicação · gestão",
+    slug: "aacb", name: "Gestão de associados · AACB", period: "Projeto estruturado", category: "Aplicação · gestão",
     summary: "Estrutura de aplicação para organizar associados e acompanhar pagamentos.", status: "Projeto · implementação a confirmar",
     context: "Proposta de aplicação de gestão com áreas de autenticação, dashboard, cadastro, histórico de pagamentos, cobranças e configurações.",
     problem: "Informações de associados e rotinas financeiras precisam de uma estrutura consistente para consulta e acompanhamento.",
@@ -58,7 +58,7 @@ export const projects: Project[] = [
     stack: ["TypeScript", "React", "React Native"], flow: ["Interface", "API planejada", "Regras", "Banco planejado", "Consulta"],
   },
   {
-    slug: "ponto-fixo", name: "Ponto Fixo", category: "Projeto autoral · ERP / SaaS",
+    slug: "ponto-fixo", name: "Ponto Fixo", period: "Em desenvolvimento", category: "Projeto autoral · ERP / SaaS",
     summary: "Exploração de arquitetura para um sistema de gestão multiempresa.", status: "Em desenvolvimento · conceito de arquitetura",
     context: "Projeto autoral de ERP/SaaS com organização de dados e rotinas por empresa.",
     problem: "Uma aplicação multiempresa precisa carregar o contexto da empresa em cada operação e definir como esse contexto participa das regras e do acesso aos dados.",

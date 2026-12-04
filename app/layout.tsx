@@ -4,6 +4,8 @@ import localFont from "next/font/local";
 import "./globals.css";
 import "./editorial.css";
 import { siteUrl } from "@/lib/site";
+import { AsciiBackground } from "@/components/ui/AsciiBackground";
+import { TargetCursor } from "@/components/ui/TargetCursor";
 
 const directionContract = `<!--
 THESIS: Apresentar o trabalho técnico de Wederson com a composição editorial da referência caiovinicios.vercel.app.
@@ -52,6 +54,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${editorialDisplay.variable} ${editorialSans.variable} ${editorialSerif.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body>
+        <AsciiBackground />
+        <TargetCursor />
         <template id="design-direction" dangerouslySetInnerHTML={{ __html: directionContract }} />
         <a className="skip-link" href="#conteudo">Pular para o conteúdo</a>
         {children}
