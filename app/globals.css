@@ -2,17 +2,18 @@
 
 :root {
   color-scheme: dark;
-  --background: #0b1020;
-  --surface: #111b2c;
-  --surface-raised: #18253b;
-  --foreground: #f5f7fa;
-  --muted: #a7b0be;
-  --accent: #70a7ff;
-  --cyan: #67d8e4;
-  --line: #2c3a50;
-  --amber: #f0bd75;
-  --violet: #bea8f5;
-  --mint: #7ddbb2;
+  --background: #050811;
+  --surface: #0c1324;
+  --surface-raised: #141f38;
+  --foreground: #eef3ff;
+  --muted: #9fb0d1;
+  --accent: #4f8cff;
+  --royal: #2563eb;
+  --cyan: #60a5fa;
+  --line: #1f2e4d;
+  --amber: #93c5fd;
+  --violet: #818cf8;
+  --mint: #38bdf8;
 }
 @theme inline {
   --color-background: var(--background);
@@ -28,7 +29,7 @@ button { font: inherit; cursor: pointer; }
 a { text-decoration: none; color: inherit; }
 button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 5px; border-radius: 3px; }
 main:focus { outline: none; }
-::selection { background: #294776; color: #fff; }
+::selection { background: #1d4ed8; color: #ffffff; }
 h1, h2, h3, p, figure { margin: 0; }
 h1, h2, h3 { line-height: 1.15; text-wrap: balance; }
 ul, ol, dl, dd { margin: 0; padding: 0; }

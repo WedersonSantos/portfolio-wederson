@@ -1,16 +1,23 @@
 ---
-name: "Wederson Ferreira — Editorial"
-description: "Portfólio de back-end, automação e dados com direção adaptada da referência do usuário."
+name: "Wederson Ferreira — Azul Royal Tech"
+description: "Portfólio de back-end, automação, dados e IA aplicada com paleta dark tech em Azul / Azul Royal."
 colors:
-  background: "#0a0705"
-  surface: "#1b1510"
-  surface-raised: "#272019"
-  foreground: "#eee6dd"
-  muted: "#b7a99b"
-  accent: "#df865c"
-  copper: "#c6592a"
-  button: "#ad4a25"
-  line: "#49372a"
+  background: "#050811"
+  surface: "#0c1324"
+  surface-raised: "#141f38"
+  foreground: "#eef3ff"
+  muted: "#9fb0d1"
+  accent: "#4f8cff"
+  royal: "#2563eb"
+  button: "#1d4ed8"
+  button-hover: "#1e40af"
+  line: "#1f2e4d"
+  cyan: "#60a5fa"
+  amber: "#93c5fd"
+  violet: "#818cf8"
+  mint: "#38bdf8"
+  impact-bg: "#edf2ff"
+  impact-fg: "#050811"
 typography:
   display:
     fontFamily: "Bebas Neue"
@@ -30,9 +37,9 @@ Referência fornecida pelo usuário: https://caiovinicios.vercel.app/.
 Capturas e comparação em `.qa/reference-redesign/`. Adaptação para o conteúdo e as rotas existentes de Wederson; não é uma cópia dos textos, da identidade pessoal ou dos projetos do autor da referência.
 
 ## Composição
-- Fundo preto quente, títulos condensados em marfim e cobre, segunda linha em contorno.
+- Fundo azul escuro profundo (`#050811`), superfícies navy (`#0c1324` / `#141f38`), títulos condensados em azul-gelo (`#eef3ff`) e Azul Royal (`#2563eb` / `#4f8cff`), segunda linha em contorno.
 - Abertura com três especialidades à esquerda e retrato real à direita; no celular, texto seguido do retrato.
-- Marca tipográfica com primeiro nome em itálico e sobrenome em cobre.
+- Marca tipográfica com primeiro nome em itálico e sobrenome em Azul Royal (`#4f8cff`).
 - Lista de seis caminhos para trajetória e cases. Usar links reais, hover discreto e foco de teclado.
 - Faixa estática de especialidades. Não introduzir movimento contínuo sem controle de pausa.
 - Cases com imagens reais ou demos identificadas, contribuição, decisões, validação, resultado e aprendizado.
@@ -52,7 +59,8 @@ As capturas de projetos existentes são preservadas. Ícones reutilizam o sistem
 - Menu mobile com nome acessível, estado expandido, fechamento por Escape e retorno do foco.
 - Manter skip link, semântica dos títulos, links externos identificados e estados de foco.
 - Não ocultar conteúdo atrás de animações de entrada.
-- Botões usam cobre mais escuro que o título para contraste com o texto claro.
+- Botões primários usam Azul Royal escuro (`#1d4ed8`, hover `#1e40af`) com texto `#ffffff` para contraste > 6.5:1 (WCAG AA/AAA).
+- Faixa de impacto invertida usa fundo `#edf2ff` e texto `#050811` (contraste WCAG AAA).
 - Movimento reduzido e modo de cores forçadas preservam legibilidade.
 - Manter os filtros e interações das demos, com indicação explícita de dados fictícios.
 

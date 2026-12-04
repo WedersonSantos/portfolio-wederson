@@ -173,15 +173,15 @@ export function AsciiBackground() {
           const trailBlend = Math.min(1, tVal * 1.15);
 
           if (trailBlend > 0.08) {
-            // Copper highlight (#df865c) blended with ivory (#eee6dd) on pointer trail
-            const red = Math.round(238 + (223 - 238) * trailBlend);
-            const green = Math.round(230 + (134 - 230) * trailBlend);
-            const blue = Math.round(221 + (92 - 221) * trailBlend);
-            const alpha = Math.min(0.95, 0.26 + density * 0.42 + trailBlend * 0.38);
+            // Royal Blue highlight (#3b82f6 / #60a5fa) blended with ice-blue (#dbeafe) on pointer trail
+            const red = Math.round(219 + (59 - 219) * trailBlend);
+            const green = Math.round(234 + (130 - 234) * trailBlend);
+            const blue = Math.round(254 + (246 - 254) * trailBlend);
+            const alpha = Math.min(0.95, 0.28 + density * 0.42 + trailBlend * 0.4);
             ctx.fillStyle = `rgba(${red}, ${green}, ${blue}, ${alpha.toFixed(3)})`;
           } else {
             const alpha = Math.min(0.7, (0.14 + density * 0.48) * cleanMask);
-            ctx.fillStyle = `rgba(238, 230, 221, ${alpha.toFixed(3)})`;
+            ctx.fillStyle = `rgba(219, 234, 254, ${alpha.toFixed(3)})`;
           }
 
           ctx.fillText(glyph, x, y);

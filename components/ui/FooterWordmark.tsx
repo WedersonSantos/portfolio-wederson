@@ -125,12 +125,12 @@ export function FooterWordmark() {
 
         if (disp > 1.5) {
           const blend = Math.min(1, disp / 26);
-          const red = Math.round(238 + (223 - 238) * blend);
-          const green = Math.round(230 + (134 - 230) * blend);
-          const blue = Math.round(221 + (92 - 221) * blend);
+          const red = Math.round(238 + (79 - 238) * blend);
+          const green = Math.round(243 + (140 - 243) * blend);
+          const blue = Math.round(255 + (255 - 255) * blend);
           ctx.fillStyle = `rgb(${red}, ${green}, ${blue})`;
         } else {
-          ctx.fillStyle = "#eee6dd";
+          ctx.fillStyle = "#eef3ff";
         }
 
         ctx.beginPath();

@@ -95,7 +95,7 @@ export function TargetCursor() {
       if (el === activeTarget) return;
       activeTarget = el;
       if (el) {
-        lockedAngle = Math.round(curAngle / 90) * 90;
+        lockedAngle = Math.round(curAngle / 180) * 180;
         targetBorderRadius = readTargetRadius(el);
       } else {
         targetBorderRadius = 0;
@@ -123,8 +123,10 @@ export function TargetCursor() {
         if (rect.width > 0 && rect.height > 0) {
           const cx = rect.left + rect.width * 0.5;
           const cy = rect.top + rect.height * 0.5;
-          goalX = cx + (mouseX - cx) * 0.08;
-          goalY = cy + (mouseY - cy) * 0.08;
+          const offsetX = Math.max(-10, Math.min(10, (mouseX - cx) * 0.05));
+          const offsetY = Math.max(-8, Math.min(8, (mouseY - cy) * 0.05));
+          goalX = cx + offsetX;
+          goalY = cy + offsetY;
           goalW = rect.width + TARGET_PADDING * 2;
           goalH = rect.height + TARGET_PADDING * 2;
           goalRadius = targetBorderRadius;
@@ -218,7 +220,7 @@ export function TargetCursor() {
     function onReducedMotionChange(event: MediaQueryListEvent) {
       reducedMotion = event.matches;
       if (reducedMotion) {
-        curAngle = Math.round(curAngle / 90) * 90;
+        curAngle = Math.round(curAngle / 180) * 180;
         lockedAngle = curAngle;
       }
     }

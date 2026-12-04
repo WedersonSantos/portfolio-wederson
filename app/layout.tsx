@@ -8,11 +8,11 @@ import { AsciiBackground } from "@/components/ui/AsciiBackground";
 import { TargetCursor } from "@/components/ui/TargetCursor";
 
 const directionContract = `<!--
-THESIS: Apresentar o trabalho técnico de Wederson com a composição editorial da referência caiovinicios.vercel.app.
-OWN-WORLD: Preto quente, cobre e marfim; Bebas Neue em títulos, Space Grotesk no corpo e Cormorant Garamond nas passagens editoriais.
-STORY: Retrato e especialidades, caminhos diretos, projetos com evidências, trajetória, processo e contato.
+THESIS: Apresentar o trabalho técnico de Wederson com direção dark tech em Azul Royal e composição editorial.
+OWN-WORLD: Azul escuro profundo (#050811), superfícies navy (#0c1324 / #141f38), texto gelo (#eef3ff) e acentos em Azul Royal (#4f8cff / #2563eb / #1d4ed8); Bebas Neue em títulos, Space Grotesk no corpo e Cormorant Garamond nas passagens editoriais.
+STORY: Retrato e especialidades, caminhos diretos, faixa de impacto, projetos com evidências, trajetória, processo e contato.
 FIRST VIEWPORT: Título em três linhas à esquerda e retrato real à direita. Conteúdo visível sem depender de animação.
-FORM: Adaptação da referência fornecida; conteúdo, fotografia e rotas pertencem ao portfólio de Wederson.
+FORM: Identidade Azul Royal Tech com fundo ASCII interativo, cursor magnético e wordmark halftone no rodapé.
 -->`;
 
 const editorialDisplay = Bebas_Neue({ variable: "--font-display", subsets: ["latin"], weight: "400", display: "swap" });
