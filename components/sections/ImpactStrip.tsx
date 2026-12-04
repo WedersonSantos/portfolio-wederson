@@ -1,23 +1,23 @@
 const impactMetrics = [
   {
-    value: "3d → 3h",
-    label: "REDUÇÃO NO PIPELINE FARMGEO",
-    caption: "Processamento em lote de dados geoespaciais",
+    value: "-97,5%",
+    label: "TEMPO DE PROCESSAMENTO GIS",
+    caption: "FarmGeo: de até 5 dias para ~3 horas com Python + multiprocessamento",
+  },
+  {
+    value: "-50%",
+    label: "TEMPO MÉDIO DE ATENDIMENTO",
+    caption: "Apollo: de 16 para 8 min com base de conhecimento + IA Generativa",
+  },
+  {
+    value: "-95%",
+    label: "CONTEXTO EM AGENTES DE IA",
+    caption: "Maestri: carga fixa reduzida de ~76 KB para ~3,7 KB por tarefa",
   },
   {
     value: "4+ ANOS",
-    label: "ATUAÇÃO EM DESENVOLVIMENTO",
-    caption: "Back-end, APIs, automação e sistemas web",
-  },
-  {
-    value: "5 CASES",
-    label: "PROJETOS DOCUMENTADOS",
-    caption: "Entregas profissionais e demos técnicas",
-  },
-  {
-    value: "3 EMPRESAS",
-    label: "EXPERIÊNCIA EM PRODUÇÃO",
-    caption: "ERP, dados geoespaciais e plataformas web",
+    label: "EXPERIÊNCIA EM BACK-END E DADOS",
+    caption: "Python, PHP, SQL, APIs REST, automação e sistemas web",
   },
 ] as const;
 

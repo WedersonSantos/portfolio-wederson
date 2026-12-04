@@ -6,7 +6,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/wederson-ferreira-dos-santos-157229247/",
   location: "Uberlândia · MG, Brasil",
   education: "Sistemas de Informação",
-  institution: "Faculdade Anhanguera",
+  institution: "Anhanguera Educacional",
   graduation: "Conclusão prevista: dezembro de 2026",
 } as const;
 

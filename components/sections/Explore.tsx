@@ -4,8 +4,8 @@ import { Icon } from "@/components/ui/Icon";
 const paths = [
   { title: "Sobre mim", detail: "Trajetória, atuação e o que orienta meu trabalho", href: "#sobre" },
   { title: "Experiência e currículo", detail: "Desenvolvimento web · integrações · suporte a ERP", href: "#experiencia" },
-  { title: "Automação e dados", detail: "FarmGeo · Python · integridade · de 3 dias para 3 horas", href: "/projetos/farmgeo" },
-  { title: "IA aplicada", detail: "Documentação técnica · contexto · consulta assistida", href: "/projetos/base-conhecimento" },
+  { title: "Automação e dados", detail: "FarmGeo · Python · GDAL · de até 5 dias para ~3 horas (-97,5%)", href: "/projetos/farmgeo" },
+  { title: "IA aplicada e agentes", detail: "Maestri · fluxo E0–E4 · -95% de contexto por tarefa", href: "/projetos/maestri" },
   { title: "Web e interfaces", detail: "Achei Araxá · navegação · interface de chat", href: "/projetos/achei-araxa" },
   { title: "Arquitetura em evolução", detail: "Ponto Fixo · projeto autoral · contexto multiempresa", href: "/projetos/ponto-fixo" },
 ];

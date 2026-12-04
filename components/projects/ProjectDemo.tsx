@@ -26,6 +26,58 @@ const services = [
   { category: "Documentos", name: "Solicitação de documento", text: "Nesta simulação, confira os documentos necessários e consulte o canal responsável antes de iniciar a solicitação." },
   { category: "Atendimento", name: "Agendamento de atendimento", text: "Nesta simulação, escolha o assunto e confira os horários disponíveis no canal responsável. Nenhum agendamento é realizado aqui." },
 ];
+const maestriStages = [
+  {
+    code: "E0",
+    title: "Plano e escopo",
+    role: "Maestro",
+    beforeKb: 106,
+    afterKb: 13,
+    beforeFiles: "AGENTS.md (12,8 KB) + TASK_STATE (59 KB) + HANDOFF (25 KB) + notas completas",
+    afterFiles: "Índice curto (2,7 KB) + resumo ativo (4 KB) + contrato da tarefa (~3,7 KB)",
+    output: "Especificação fechada, critérios de pronto e ADR quando há decisão arquitetural.",
+  },
+  {
+    code: "E1",
+    title: "Execução isolada",
+    role: "Executores ×2",
+    beforeKb: 76,
+    afterKb: 3.7,
+    beforeFiles: "Histórico global da equipe + handoffs antigos + documentação completa",
+    afterFiles: "Apenas briefing da tarefa + arquivos do escopo em branch isolada",
+    output: "Código implementado, lint/build locais e commits pequenos.",
+  },
+  {
+    code: "E2",
+    title: "Segurança e QA",
+    role: "Segurança + QA (Playwright)",
+    beforeKb: 76,
+    afterKb: 3.7,
+    beforeFiles: "Todo o histórico de entregas anteriores + logs acumulados",
+    afterFiles: "Diff da branch + checklist de regressão, a11y e checagens de segurança",
+    output: "Evidências automatizadas no Playwright e lista objetiva de bloqueios ou aprovação.",
+  },
+  {
+    code: "E3",
+    title: "Revisão independente",
+    role: "Revisor",
+    beforeKb: 76,
+    afterKb: 3.7,
+    beforeFiles: "Contexto misturado de execução + conversas longas",
+    afterFiles: "Diff limpo + especificação + relatório de E2",
+    output: "Parecer técnico independente, sem o executor revisar o próprio código.",
+  },
+  {
+    code: "E4",
+    title: "Merge e memória",
+    role: "Maestro + Arquivista (Obsidian)",
+    beforeKb: 84,
+    afterKb: 4.5,
+    beforeFiles: "Anexação contínua em arquivos monolíticos de estado",
+    afterFiles: "Aprovação humana + nota curta em Obsidian / ADR + handoff enxuto (1,8 KB)",
+    output: "Entrega registrada sem inflar o contexto das próximas tarefas.",
+  },
+];
 
 function FarmGeoDemo() {
   const [processed, setProcessed] = useState(false);
@@ -61,6 +113,83 @@ function ServicesDemo() {
   return <><label className="demo-label" htmlFor="service-category">Categoria de exemplo</label><select id="service-category" value={selected} onChange={event => { setSelected(Number(event.target.value)); setShowGuidance(false); }}>{services.map((item, index) => <option key={item.category} value={index}>{item.category}</option>)}</select><div className="demo-service"><h3>{service.name}</h3><p>Um caminho organizado: categoria → informação → orientação.</p><button className="button demo-secondary" onClick={() => setShowGuidance(!showGuidance)} aria-expanded={showGuidance} aria-controls="service-guidance">{showGuidance ? "Ocultar orientação" : "Consultar orientação fictícia"}</button></div><div id="service-guidance" className="demo-feedback" role="status" hidden={!showGuidance}><strong>Orientação demonstrativa</strong><p>{service.text}</p><p>Resposta fixa de exemplo. Não é um chat real nem uma integração com IA.</p></div></>;
 }
 
+function MaestriDemo() {
+  const [mode, setMode] = useState<"before" | "after">("after");
+  const [stageIndex, setStageIndex] = useState(0);
+  const stage = maestriStages[stageIndex];
+  const isAfter = mode === "after";
+  const currentKb = isAfter ? stage.afterKb : stage.beforeKb;
+  const reductionPct = Math.round(((stage.beforeKb - stage.afterKb) / stage.beforeKb) * 100);
+
+  return (
+    <>
+      <div className="demo-toolbar">
+        <p>
+          Modo de leitura de contexto:{" "}
+          <strong>
+            {isAfter
+              ? "Depois (princípio da necessidade ~3,7 KB)"
+              : "Antes (leitura completa ~76 KB)"}
+          </strong>
+        </p>
+        <button
+          type="button"
+          className="button button-primary"
+          onClick={() => setMode(isAfter ? "before" : "after")}
+        >
+          {isAfter
+            ? "Comparar com Antes (~76 KB)"
+            : "Alternar para Depois (~3,7 KB)"}
+        </button>
+      </div>
+
+      <label className="demo-label" htmlFor="maestri-stage">
+        Etapa do fluxo E0–E4
+      </label>
+      <select
+        id="maestri-stage"
+        value={stageIndex}
+        onChange={(event) => setStageIndex(Number(event.target.value))}
+      >
+        {maestriStages.map((item, index) => (
+          <option key={item.code} value={index}>
+            {item.code} · {item.title} ({item.role})
+          </option>
+        ))}
+      </select>
+
+      <div className="demo-columns" aria-live="polite" aria-atomic="true">
+        <div>
+          <h3>
+            {stage.code} · {stage.title}
+          </h3>
+          <ul className="demo-records">
+            <li>
+              <strong>Papel responsável</strong>
+              <span>{stage.role}</span>
+            </li>
+            <li>
+              <strong>Contexto carregado neste modo</strong>
+              <span>{isAfter ? stage.afterFiles : stage.beforeFiles}</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3>Impacto estimado na etapa</h3>
+          <p className="demo-result">
+            Carga estimada: ~{String(currentKb).replace(".", ",")} KB{" "}
+            {isAfter ? `(-${reductionPct}% frente ao modo completo)` : "(leitura monolítica sem recorte)"}
+          </p>
+          <p className="demo-answer">{stage.output}</p>
+          <p className="demo-caption">
+            Simulação local ilustrativa baseada nos tamanhos medidos de AGENTS.md (12,8→2,7 KB), TASK_STATE (59→4 KB) e HANDOFF (25→1,8 KB). Não executa agentes nem consome APIs externas.
+          </p>
+        </div>
+      </div>
+    </>
+  );
+}
+
 export function ProjectDemo({ slug }: { slug: string }) {
-  return <div className="demo-body">{slug === "farmgeo" ? <FarmGeoDemo /> : slug === "base-conhecimento" ? <KnowledgeDemo /> : slug === "aacb" ? <AssociationDemo /> : slug === "ponto-fixo" ? <TenantDemo /> : <ServicesDemo />}</div>;
+  return <div className="demo-body">{slug === "farmgeo" ? <FarmGeoDemo /> : slug === "maestri" ? <MaestriDemo /> : slug === "base-conhecimento" ? <KnowledgeDemo /> : slug === "aacb" ? <AssociationDemo /> : slug === "ponto-fixo" ? <TenantDemo /> : <ServicesDemo />}</div>;
 }

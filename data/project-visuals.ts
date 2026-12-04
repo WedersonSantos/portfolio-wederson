@@ -9,11 +9,17 @@ export type ProjectVisualData = {
 };
 
 export const projectVisuals: Record<string, ProjectVisualData> = {
-  farmgeo: {
+  "farmgeo": {
     src: "/images/farmgeo-mapa.png", width: 960, height: 609,
     alt: "Mapa FarmGeo com imagem de satélite, perímetros de imóveis, busca e painel de informações com identificadores mascarados.",
     label: "Interface do projeto",
     caption: "Mapa com camadas geoespaciais e consulta de imóveis. Identificadores mascarados na captura fornecida.",
+  },
+  maestri: {
+    src: "/images/maestri-arquitetura.svg", width: 960, height: 600,
+    alt: "Diagrama arquitetural do sistema multiagente Maestri ilustrando o fluxo E0 a E4 com papéis isolados e redução de contexto de ~76 KB para ~3,7 KB (-95%).",
+    label: "Interface do projeto",
+    caption: "Esquema arquitetural do fluxo E0–E4, papéis isolados e redução de carga fixa de contexto por tarefa (-95%).",
   },
   "base-conhecimento": {
     src: "/images/base-conhecimento-consulta.png", width: 941, height: 609,

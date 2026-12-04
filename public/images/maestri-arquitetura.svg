@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="maestri-title maestri-desc">
+  <title id="maestri-title">Arquitetura Maestri — Equipe de Agentes de IA</title>
+  <desc id="maestri-desc">Diagrama arquitetural do fluxo multiagente E0 a E4 com papéis isolados e redução de carga fixa de contexto de ~76 KB para ~3,7 KB (-95%).</desc>
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b1510"/>
+      <stop offset="55%" stop-color="#0f0b08"/>
+      <stop offset="100%" stop-color="#0a0705"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#49372a" fill-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#bg-grad)"/>
+  <rect width="960" height="600" fill="url(#dot-grid)"/>
+
+  <!-- Header -->
+  <rect x="36" y="32" width="888" height="64" fill="#1b1510" stroke="#49372a" stroke-width="1"/>
+  <text x="58" y="60" fill="#df865c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">SISTEMA MULTIAGENTE · ENGENHARIA DE CONTEXTO</text>
+  <text x="58" y="82" fill="#eee6dd" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600">Maestri — Orquestração E0–E4 com Papéis Isolados</text>
+  <rect x="756" y="47" width="146" height="34" fill="#272019" stroke="#df865c" stroke-width="1"/>
+  <text x="829" y="69" text-anchor="middle" fill="#df865c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">-95% CONTEXTO</text>
+
+  <!-- Pipeline E0 - E4 -->
+  <text x="36" y="128" fill="#b7a99b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.8">FLUXO DE ENTREGA AUDITÁVEL</text>
+
+  <!-- E0 -->
+  <rect x="36" y="142" width="156" height="96" fill="#1b1510" stroke="#df865c" stroke-width="1.2"/>
+  <text x="52" y="168" fill="#df865c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">E0 · PLANO</text>
+  <text x="52" y="192" fill="#eee6dd" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Maestro</text>
+  <text x="52" y="212" fill="#b7a99b" font-family="system-ui, sans-serif" font-size="11">Escopo, ADR e</text>
+  <text x="52" y="226" fill="#b7a99b" font-family="system-ui, sans-serif" font-size="11">contrato mínimo</text>
+
+  <!-- Arrow 0->1 -->
+  <path d="M192 190 L216 190 M210 184 L217 190 L210 196" fill="none" stroke="#df865c" stroke-width="1.5"/>
+
+  <!-- E1 -->
+  <rect x="219" y="142" width="156" height="96" fill="#1b1510" stroke="#49372a" stroke-width="1"/>
+  <text x="235" y="168" fill="#df865c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">E1 · EXECUÇÃO</text>
+  <text x="235" y="192" fill="#eee6dd" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Executores ×2</text>
+  <text x="235" y="212" fill="#b7a99b" font-family="system-ui, sans-serif" font-size="11">Branches isoladas</text>
+  <text x="235" y="226" fill="#b7a99b" font-family="system-ui, sans-serif" font-size="11">e commits limpos</text>
+
+  <!-- Arrow 1->2 -->
+  <path d="M375 190 L399 190 M393 184 L400 190 L393 196" fill="none" stroke="#df865c" stroke-width="1.5"/>
+
+  <!-- E2 -->
+  <rect x="402" y="142" width="156" height="96" fill="#1b1510" stroke="#49372a" stroke-width="1"/>
+  <text x="418" y="168" fill="#df865c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">E2 · SEG &amp; QA</text>
+  <text x="418" y="192" fill="#eee6dd" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Segurança + QA</text>
+  <text x="418" y="212" fill="#b7a99b" font-family="system-ui, sans-serif" font-size="11">Playwright, a11y</text>
+  <text x="418" y="226" fill="#b7a99b" font-family="system-ui, sans-serif" font-size="11">e auditoria OWASP</text>
+
+  <!-- Arrow 2->3 -->
+  <path d="M558 190 L582 190 M576 184 L583 190 L576 196" fill="none" stroke="#df865c" stroke-width="1.5"/>
+
+  <!-- E3 -->
+  <rect x="585" y="142" width="156" height="96" fill="#1b1510" stroke="#49372a" stroke-width="1"/>
+  <text x="601" y="168" fill="#df865c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">E3 · REVISÃO</text>
+  <text x="601" y="192" fill="#eee6dd" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Revisor</text>
+  <text x="601" y="212" fill="#b7a99b" font-family="system-ui, sans-serif" font-size="11">Code review</text>
+  <text x="601" y="226" fill="#b7a99b" font-family="system-ui, sans-serif" font-size="11">independente</text>
+
+  <!-- Arrow 3->4 -->
+  <path d="M741 190 L765 190 M759 184 L766 190 L759 196" fill="none" stroke="#df865c" stroke-width="1.5"/>
+
+  <!-- E4 -->
+  <rect x="768" y="142" width="156" height="96" fill="#272019" stroke="#df865c" stroke-width="1.2"/>
+  <text x="784" y="168" fill="#df865c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">E4 · MERGE</text>
+  <text x="784" y="192" fill="#eee6dd" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Aprovação</text>
+  <text x="784" y="212" fill="#b7a99b" font-family="system-ui, sans-serif" font-size="11">Gate humano +</text>
+  <text x="784" y="226" fill="#b7a99b" font-family="system-ui, sans-serif" font-size="11">registro em ADR</text>
+
+  <!-- Support roles bar -->
+  <rect x="36" y="258" width="888" height="44" fill="#1b1510" stroke="#49372a" stroke-width="1"/>
+  <text x="56" y="284" fill="#b7a99b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">APOIO SOB DEMANDA:</text>
+  <text x="216" y="284" fill="#eee6dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Pesquisador · Arquivista (Obsidian + ADRs) · Mídia</text>
+  <text x="904" y="284" text-anchor="end" fill="#df865c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">LEITURA POR NECESSIDADE</text>
+
+  <!-- Bottom left: Context reduction chart -->
+  <rect x="36" y="324" width="520" height="240" fill="#1b1510" stroke="#49372a" stroke-width="1"/>
+  <text x="58" y="354" fill="#df865c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6">OTIMIZAÇÃO DE CONTEXTO POR ARTEFATO</text>
+
+  <!-- Row 1: Carga fixa -->
+  <text x="58" y="388" fill="#eee6dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Carga fixa / tarefa</text>
+  <text x="534" y="388" text-anchor="end" fill="#df865c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">~76 KB → ~3,7 KB (-95%)</text>
+  <rect x="58" y="396" width="476" height="8" fill="#272019"/>
+  <rect x="58" y="396" width="24" height="8" fill="#df865c"/>
+
+  <!-- Row 2: Maestro -->
+  <text x="58" y="432" fill="#eee6dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Contexto do Maestro</text>
+  <text x="534" y="432" text-anchor="end" fill="#df865c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">~106 KB → ~13 KB (-88%)</text>
+  <rect x="58" y="440" width="476" height="8" fill="#272019"/>
+  <rect x="58" y="440" width="58" height="8" fill="#df865c"/>
+
+  <!-- Row 3: TASK_STATE -->
+  <text x="58" y="476" fill="#eee6dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">TASK_STATE.md</text>
+  <text x="534" y="476" text-anchor="end" fill="#b7a99b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">59 KB → 4 KB</text>
+  <rect x="58" y="484" width="476" height="8" fill="#272019"/>
+  <rect x="58" y="484" width="32" height="8" fill="#c6592a"/>
+
+  <!-- Row 4: AGENTS + HANDOFF -->
+  <text x="58" y="520" fill="#eee6dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">AGENTS.md · HANDOFF.md</text>
+  <text x="534" y="520" text-anchor="end" fill="#b7a99b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">12,8→2,7 KB · 25→1,8 KB</text>
+  <rect x="58" y="528" width="476" height="8" fill="#272019"/>
+  <rect x="58" y="528" width="56" height="8" fill="#c6592a"/>
+
+  <!-- Bottom right: Big highlight -->
+  <rect x="576" y="324" width="348" height="240" fill="#272019" stroke="#df865c" stroke-width="1"/>
+  <text x="602" y="362" fill="#df865c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6">IMPACTO MEDIDO</text>
+  <text x="602" y="438" fill="#eee6dd" font-family="system-ui, -apple-system, sans-serif" font-size="76" font-weight="700">-95%</text>
+  <text x="602" y="474" fill="#eee6dd" font-family="system-ui, sans-serif" font-size="15">76 KB → 3,7 KB por tarefa</text>
+  <line x1="602" y1="496" x2="898" y2="496" stroke="#49372a" stroke-width="1"/>
+  <text x="602" y="522" fill="#b7a99b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Memória em notas curtas (Obsidian)</text>
+  <text x="602" y="542" fill="#b7a99b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Decisões registradas em ADRs</text>
+</svg>

@@ -14,6 +14,7 @@ export function ProjectVisual({
   const visual = projectVisuals[slug];
   if (!visual) return null;
   const { crop } = visual;
+  const isSvg = visual.src.endsWith(".svg");
 
   if (showcase) {
     return (
@@ -24,6 +25,7 @@ export function ProjectVisual({
             alt={visual.alt}
             width={visual.width}
             height={visual.height}
+            unoptimized={isSvg}
             sizes="(max-width: 760px) calc(100vw - 48px), (max-width: 1100px) 46vw, 580px"
             className={crop ? "project-capture is-cropped" : "project-capture project-capture-cover"}
             style={crop ? {
@@ -45,6 +47,7 @@ export function ProjectVisual({
           alt={visual.alt}
           width={visual.width}
           height={visual.height}
+          unoptimized={isSvg}
           sizes={compact ? "(max-width: 800px) calc(100vw - 40px), (max-width: 1100px) 220px, 280px" : "(max-width: 800px) calc(100vw - 40px), (max-width: 1100px) calc(100vw - 64px), 1240px"}
           className={crop ? "project-capture is-cropped" : "project-capture"}
           style={crop ? {
